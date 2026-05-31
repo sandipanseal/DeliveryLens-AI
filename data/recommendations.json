@@ -1,0 +1,19 @@
+[
+  {
+    "id": "rec-review-slo",
+    "title": "Introduce a rotating review owner",
+    "source_diagnosis": "diag-review-queue",
+    "action": "Create a four-hour merge-request review pickup SLO and rotate one review owner per day.",
+    "target_metric": "median_review_pickup_hours",
+    "status": "pending"
+  },
+  {
+    "id": "rec-blocker-escalation",
+    "title": "Escalate blocked Jira work after four hours",
+    "source_diagnosis": "diag-blocked-work",
+    "action": "Post a Jira comment and notify the team lead when blocked work exceeds four hours.",
+    "target_metric": "blocked_hours",
+    "status": "pending"
+  }
+]
+

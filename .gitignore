@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.zip
+.terraform/
+*.tfstate
+*.tfstate.*
+infra/terraform/lambda-package.zip
+infra/terraform/frontend-bundle.zip
+

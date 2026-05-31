@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="DeliveryLens AI turns Jira and GitLab delivery signals into auditable workflow intelligence."
+    />
+    <title>DeliveryLens AI | Delivery Intelligence Command Center</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="grid-plane"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="DeliveryLens AI home">
+        <span class="brand-mark">
+          <span></span><span></span><span></span>
+        </span>
+        <span>DeliveryLens <b>AI</b></span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#intelligence">Intelligence</a>
+        <a href="#query">Ask data</a>
+        <a href="#workflow">Workflow</a>
+      </nav>
+      <div class="workspace-status">
+        <i></i>
+        <span>Demo workspace</span>
+        <small>LIVE</small>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="kicker"><span>01</span> ENTERPRISE DELIVERY INTELLIGENCE</p>
+          <h1>See the friction.<br /><em>Ship with clarity.</em></h1>
+          <p class="hero-description">
+            DeliveryLens connects Jira, GitLab and CI signals to surface the workflow
+            bottlenecks quietly draining engineering momentum.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#intelligence">
+              Explore command center
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="button ghost" href="#query">
+              <span class="play-icon" aria-hidden="true">▶</span>
+              Query delivery data
+            </a>
+          </div>
+          <div class="trust-row">
+            <span><i></i> Auditable evidence</span>
+            <span><i></i> Human approval</span>
+            <span><i></i> Read-only queries</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Delivery intelligence visualization">
+          <div class="visual-glow"></div>
+          <div class="orbit orbit-outer">
+            <span class="orbit-node node-jira">J</span>
+            <span class="orbit-node node-gitlab">G</span>
+          </div>
+          <div class="orbit orbit-mid">
+            <span class="orbit-dot dot-one"></span>
+            <span class="orbit-dot dot-two"></span>
+          </div>
+          <div class="intelligence-core">
+            <div class="core-scan"></div>
+            <div class="core-grid"></div>
+            <div class="core-center">
+              <span>FLOW</span>
+              <strong>92</strong>
+              <small>SIGNAL SCORE</small>
+            </div>
+          </div>
+          <div class="floating-card signal-card">
+            <span class="card-icon">↗</span>
+            <div>
+              <small>VELOCITY SIGNAL</small>
+              <strong>+24.6%</strong>
+            </div>
+          </div>
+          <div class="floating-card evidence-card">
+            <small>ACTIVE PIPELINE</small>
+            <div class="pipeline-bars"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="visual-caption">
+            <span class="pulse"></span>
+            <span>Analyzing delivery flow</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="proof-strip" aria-label="Product attributes">
+        <div><strong>AUDITABLE</strong><span>Ticket-level evidence</span></div>
+        <div><strong>GUARDED</strong><span>Allowlisted SQL only</span></div>
+        <div><strong>MEASURABLE</strong><span>ROI with assumptions</span></div>
+        <div><strong>CONNECTED</strong><span>Jira + GitLab signals</span></div>
+      </section>
+
+      <section id="intelligence" class="section-shell">
+        <div class="section-heading">
+          <div>
+            <p class="kicker"><span>02</span> LIVE INTELLIGENCE</p>
+            <h2>Your delivery flow, decoded.</h2>
+          </div>
+          <div class="section-meta">
+            <span class="pulse"></span>
+            <span id="last-updated">Loading workspace...</span>
+          </div>
+        </div>
+        <div id="metrics" class="metric-grid"></div>
+      </section>
+
+      <section class="section-shell workspace-grid">
+        <article class="glass-panel diagnosis-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="kicker"><span>03</span> DIAGNOSIS ENGINE</p>
+              <h2>Priority signals</h2>
+            </div>
+            <span class="panel-chip">AUDITABLE BASELINE</span>
+          </div>
+          <div id="diagnoses" class="diagnosis-list loading-block">Loading diagnoses...</div>
+        </article>
+
+        <article class="glass-panel roi-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="kicker"><span>04</span> ROI MEASUREMENT</p>
+              <h2>Intervention impact</h2>
+            </div>
+          </div>
+          <div id="roi" class="loading-block">Loading ROI...</div>
+        </article>
+      </section>
+
+      <section id="query" class="section-shell data-grid">
+        <article class="glass-panel query-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="kicker"><span>05</span> GUARDED TEXT2SQL</p>
+              <h2>Ask your delivery data.</h2>
+            </div>
+            <span class="secure-chip"><i></i> READ-ONLY</span>
+          </div>
+          <p class="panel-intro">
+            Natural-language analytics compiled into inspected, allowlisted Athena templates.
+          </p>
+          <div class="query-presets" aria-label="Suggested questions">
+            <button type="button" data-question="Which tickets waited longest for review?">Review delays</button>
+            <button type="button" data-question="Show blocked tickets">Blocked work</button>
+            <button type="button" data-question="Where are CI failures wasting time?">CI waste</button>
+            <button type="button" data-question="Show slowest delivery cycle">Cycle time</button>
+          </div>
+          <form id="query-form">
+            <label class="sr-only" for="question">Ask a delivery analytics question</label>
+            <input
+              id="question"
+              value="Which tickets waited longest for review?"
+              autocomplete="off"
+            />
+            <button class="button primary" type="submit">
+              Run safe query <span aria-hidden="true">→</span>
+            </button>
+          </form>
+          <div class="sql-shell">
+            <div class="sql-header">
+              <span><i></i><i></i><i></i></span>
+              <small>ATHENA TEMPLATE PREVIEW</small>
+              <b>ALLOWLISTED</b>
+            </div>
+            <pre id="sql">Waiting for query...</pre>
+          </div>
+          <div id="query-results" class="table-shell"></div>
+        </article>
+
+        <aside class="glass-panel readiness-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="kicker"><span>06</span> SERVICE MESH</p>
+              <h2>Runtime readiness</h2>
+            </div>
+          </div>
+          <div id="ai-services" class="service-stack loading-block">Loading services...</div>
+          <div class="divider"></div>
+          <div id="integrations" class="service-stack loading-block">Loading connectors...</div>
+        </aside>
+      </section>
+
+      <section id="workflow" class="section-shell workflow-grid">
+        <article class="glass-panel recommendation-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="kicker"><span>07</span> HUMAN-IN-THE-LOOP</p>
+              <h2>Approval queue</h2>
+            </div>
+            <span class="panel-chip">STEP FUNCTIONS READY</span>
+          </div>
+          <div id="recommendations" class="recommendation-list loading-block">
+            Loading recommendations...
+          </div>
+        </article>
+
+        <article class="glass-panel ticket-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="kicker"><span>08</span> FLOW EXPLORER</p>
+              <h2>Ticket-level evidence</h2>
+            </div>
+            <span class="panel-chip">BOOTSTRAP DATA</span>
+          </div>
+          <div id="tickets" class="table-shell loading-block">Loading ticket flow...</div>
+        </article>
+      </section>
+
+      <section class="section-shell architecture-section">
+        <div class="section-heading">
+          <div>
+            <p class="kicker"><span>09</span> PLATFORM ARCHITECTURE</p>
+            <h2>Designed for trust at every hop.</h2>
+          </div>
+          <p class="architecture-copy">
+            Replayable ingestion, curated analytics and explicit approval gates keep every
+            recommendation inspectable.
+          </p>
+        </div>
+        <div class="architecture-flow">
+          <div class="arch-node"><small>SOURCES</small><strong>Jira + GitLab</strong><span>REST · GraphQL</span></div>
+          <i class="arch-line"></i>
+          <div class="arch-node"><small>INGEST</small><strong>SQS Event Lake</strong><span>Verified webhooks</span></div>
+          <i class="arch-line"></i>
+          <div class="arch-node featured"><small>INTELLIGENCE</small><strong>DeliveryLens</strong><span>Auditable diagnosis</span></div>
+          <i class="arch-line"></i>
+          <div class="arch-node"><small>ANALYTICS</small><strong>Glue + Athena</strong><span>Read-only metrics</span></div>
+          <i class="arch-line"></i>
+          <div class="arch-node"><small>ACTION</small><strong>Human Approval</strong><span>Measured change</span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#top">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span>DeliveryLens <b>AI</b></span>
+      </a>
+      <p>Enterprise workflow intelligence with evidence built in.</p>
+      <span>LOCAL DEMO · v0.1.0</span>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

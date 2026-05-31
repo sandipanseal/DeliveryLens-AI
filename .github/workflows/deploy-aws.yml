@@ -1,0 +1,38 @@
+name: Deploy AWS serverless stack
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [aws-deploy]
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_ROLE_TO_ASSUME }}
+          aws-region: eu-central-1
+      - uses: hashicorp/setup-terraform@v3
+      - name: Build Lambda ZIP
+        shell: pwsh
+        run: ./scripts/build_lambda.ps1
+      - name: Terraform apply
+        working-directory: infra/terraform
+        env:
+          TF_VAR_jira_webhook_secret: ${{ secrets.JIRA_WEBHOOK_SECRET }}
+          TF_VAR_gitlab_webhook_secret: ${{ secrets.GITLAB_WEBHOOK_SECRET }}
+        run: |
+          terraform init
+          terraform apply -auto-approve
+      - name: Publish frontend and invalidate CloudFront
+        shell: pwsh
+        run: ./scripts/deploy_frontend.ps1

@@ -1,0 +1,2 @@
+-r requirements.txt
+dspy-ai==2.6.27

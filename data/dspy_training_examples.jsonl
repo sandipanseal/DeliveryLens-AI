@@ -1,0 +1,5 @@
+{"summary":{"median_review_pickup_hours":18.0,"blocked_hours":4.0,"wasted_ci_minutes":0},"evidence":["OPS-21 waited 26h for review","OPS-22 waited 10h for review"],"expected_category":"review_queue","expected_action":"Introduce a rotating review owner and a review pickup SLO."}
+{"summary":{"median_review_pickup_hours":2.0,"blocked_hours":31.0,"wasted_ci_minutes":0},"evidence":["API-31 remained blocked for 31h"],"expected_category":"blocked_work","expected_action":"Escalate Jira blockers automatically after four hours."}
+{"summary":{"median_review_pickup_hours":2.0,"blocked_hours":0.0,"wasted_ci_minutes":112},"evidence":["WEB-44 retried a flaky browser job four times"],"expected_category":"ci_retries","expected_action":"Quarantine flaky jobs and assign an owner."}
+{"summary":{"median_review_pickup_hours":3.0,"blocked_hours":1.0,"wasted_ci_minutes":9},"evidence":["No material delay signal detected"],"expected_category":"healthy","expected_action":"No intervention required; continue monitoring."}
+
